@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.17.0](https://github.com/F3-Nation/f3-nation/compare/admin@2.16.0...admin@2.17.0) (2026-12-29)
+
+
+### Features
+
+* **admin:** add Default Location picker to the AO edit form ([#2502](https://github.com/F3-Nation/f3-nation/issues/2502)) ([0dcf263](https://github.com/F3-Nation/f3-nation/commit/0dcf263ac1c2a0c9e170a7fbccccc829cc5300b9))
+
 ## [2.16.0](https://github.com/F3-Nation/f3-nation/compare/admin@2.15.2...admin@2.16.0) (2026-12-29)
 
 
